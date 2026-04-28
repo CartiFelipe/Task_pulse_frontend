@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TaskPulse - Criar Tarefa</title>
+    <link rel="stylesheet" href="/views/createTask/index.css" />
+    <link rel="stylesheet" href="/views/createTask/index.medias.css" />
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="container">
+        <h1 class="logo">Task<span>Pulse</span></h1>
+      </div>
+    </header>
+
+    <main class="main">
+      <div class="card">
+        <h2>Create New Task</h2>
+        <p class="subtitle">Fill in the details below to create a new task</p>
+
+        <form class="form">
+          <div class="form-group">
+            <label>Title</label>
+            <input type="text" placeholder="Ex: Study TypeScript" />
+          </div>
+
+          <div class="form-group">
+            <label>Description</label>
+            <textarea placeholder="Task details..."></textarea>
+          </div>
+
+          <div class="form-group">
+            <label>Date</label>
+            <input type="date" />
+          </div>
+
+          <div class="form-group">
+            <label>Priority</label>
+            <select>
+              <option>Low</option>
+              <option>Medium</option>
+              <option>High</option>
+            </select>
+          </div>
+
+          <button id="create_task_button">Create task</button>
+        </form>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <p>© 2026 TaskPulse</p>
+    </footer>
+
+    <script type="module" async src="./src/pagesScripts/home.ts"></script>
+  </body>
+</html>
