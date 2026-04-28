@@ -1,0 +1,23 @@
+:root {
+  --bg-primary: #0b1220;
+  --bg-secondary: #111827;
+  --bg-card: #1f2937;
+
+  --text-primary: #e5e7eb;
+  --text-secondary: #9ca3af;
+  --text-muted: #6b7280;
+
+  --border-color: #374151;
+
+  --primary: #8b5cf6;
+  --primary-hover: #7c3aed;
+
+  --accent: #22c55e;
+
+  --input-bg: #111827;
+  --input-border: #374151;
+
+  --btn-gradient: linear-gradient(135deg, #8b5cf6, #6366f1);
+
+  --shadow-card: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
