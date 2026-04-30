@@ -16,11 +16,8 @@
     /* Linting */
     "noUnusedLocals": true,
     "noUnusedParameters": true,
-    "erasableSyntaxOnly": true,
-    "noFallthroughCasesInSwitch": true,
-    "paths": {
-      "@/*": ["./src/*"]
-    }
+    "erasableSyntaxOnly": false,
+    "noFallthroughCasesInSwitch": true
   },
   "include": ["src", "views/home/home.ts"]
 }
