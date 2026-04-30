@@ -1,0 +1,102 @@
+/* =========================
+   📱 MOBILE (até 480px)
+========================= */
+@media (max-width: 480px) {
+  .main {
+    padding: 10px;
+    align-items: stretch;
+  }
+
+  .main h2 {
+    font-size: 18px;
+    text-align: center;
+  }
+
+  .table-container {
+    padding: 15px;
+  }
+
+  /* ESCONDE HEADER DA TABELA */
+  .task-table thead {
+    display: none;
+  }
+
+  /* TRANSFORMA TABELA */
+  .task-table,
+  .task-table tbody,
+  .task-table tr,
+  .task-table td {
+    display: block;
+    width: 100%;
+  }
+
+  /* CADA LINHA = CARD */
+  .task-table tr {
+    margin-bottom: 15px;
+    padding: 12px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid var(--border-color);
+  }
+
+  /* CADA CAMPO */
+  .task-table td {
+    padding: 8px 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: none;
+    font-size: 14px;
+  }
+
+  /* LABEL (usando data-label) */
+  .task-table td::before {
+    content: attr(data-label);
+    font-weight: bold;
+    color: var(--text-secondary);
+    margin-right: 10px;
+  }
+
+  /* AÇÕES */
+  .task-table td:last-child {
+    justify-content: flex-end;
+    gap: 10px;
+  }
+
+  .btn-edit,
+  .btn-delete {
+    padding: 6px 10px;
+    font-size: 13px;
+  }
+}
+
+/* =========================
+   📱 TABLET (481px - 768px)
+========================= */
+@media (min-width: 481px) and (max-width: 768px) {
+  .main {
+    padding: 15px;
+  }
+
+  .table-container {
+    padding: 20px;
+    overflow-x: auto;
+  }
+
+  .task-table {
+    min-width: 650px;
+  }
+}
+
+/* =========================
+   💻 DESKTOP (768px+)
+========================= */
+@media (min-width: 768px) {
+  .main {
+    padding: 20px 40px;
+  }
+
+  .table-container {
+    padding: 30px;
+  }
+}
